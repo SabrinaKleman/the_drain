@@ -7,7 +7,7 @@ export default function Subject() {
       year="2026"
       medium="Oil on canvas"
       dimensions='24" × 30"'
-      image="/images/subject.jpeg"
+      image="/images/subject.jpg"
    descriptionIntellectuals={
         <p>The fourth dimension. Picasso and Matisse, the patron saints of these paintings, were both familiar with the concept of a spatial fourth dimension. Picasso famously lived in the Bateau Lavoir building with Maurice Princet, an expert in spatial dimensions, and discussed with him the fourth dimension and non-Euclidean geometry. Today it remains true that a spatial fourth dimension, which would involve creating directions perpendicular to the three known spatial dimensions of length, width and height, has never been physically proven. Picasso knew about these concepts, but Dali is the most notable artist that has tried to paint a 4 dimensional object, a hypercube (tesseract) cross. In my opinion no attempt at rendering the fourth dimension in a painting has been effective and the concept of a spatial fourth dimension remains seemingly impossible for our three dimensional lives to grapple or coexist with. There is, however, no controversy in scientists today maintaining that the passage of time is itself another dimension, the quote unquote “fourth” dimension. 
 <br/>
