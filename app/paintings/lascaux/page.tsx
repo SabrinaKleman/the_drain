@@ -7,7 +7,7 @@ export default function Lascaux() {
       year="2026"
       medium="Oil on canvas"
       dimensions='30" × 60"'
-      image="/images/lascaux.jpeg"
+      image="/images/lascaux.jpg"
    descriptionIntellectuals={
         <p>The famous Lascaux cave structure, which features some of the first art created by human beings, has been reconstructed twice using modern technology. First in the form of “Lascaux II”, the cast replica and museum of the caves and subsequently in “Lascaux III”, a traveling exhibition of the museum. The act of reconstructing the cave and replicating these early paintings leads today’s artist to an obvious conclusion: contemporary man is insulated and neutered by the comforts the technological fruit his ancestors seeded and will bend the power of this inherited technological ability towards a recovery of the same emotional connection technology has made obsolete. Cha-Ching!
 <br />

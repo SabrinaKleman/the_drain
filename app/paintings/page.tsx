@@ -19,7 +19,7 @@ type Painting = {
 
 const paintings: Painting[] = [
   // — Full pages —
-  { id: 1,  title: "Lascaux IV",        year: "2026", medium: "Oil on canvas", dimensions: '30" × 60"', image: "/images/lascaux.jpeg",        type: "page",     slug: "lascaux",         width: 800, height: 1000  },
+  { id: 1,  title: "Lascaux IV",        year: "2026", medium: "Oil on canvas", dimensions: '60" x 30"', image: "/images/lascaux.jpg",        type: "page",     slug: "lascaux",         width: 1000, height: 800  },
   { id: 2,  title: "Subject; Predicate.",               year: "2026", medium: "Oil on canvas", dimensions: '24" × 30"', image: "/images/subject.jpg",           type: "page",     slug: "subject",           width: 800, height: 1000 },
   { id: 3,  title: "Television Landscape",        year: "2025", medium: "Oil on canvas", dimensions: '30" × 40"', image: "/images/tvinland.jpeg",        type: "page",     slug: "tvinland",         width: 800, height: 960  },
   { id: 4,  title: "Running out of Time into First",               year: "2026", medium: "Oil on canvas", dimensions: '30" × 40"', image: "/images/celltv.jpg",           type: "page",     slug: "celltv",           width: 800, height: 1000 },
