@@ -6,8 +6,8 @@ export default function Church() {
       title="Church Goer"
       year="2026"
       medium="Oil on panel"
-      dimensions='11" × 14"'
-      image="/images/church.jpg"
+      dimensions='36" × 30"'
+      image="/images/churchgoer.jpg"
  description={
     <>
       {/* your content here */}
