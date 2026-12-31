@@ -3,7 +3,7 @@ import PaintingDetail from "@/components/PaintingDetail";
 export default function Church() {
   return (
     <PaintingDetail
-      title="Church Goer"
+      title="Church"
       year="2026"
       medium="Oil on panel"
       dimensions='36" × 30"'

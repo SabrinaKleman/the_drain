@@ -21,7 +21,7 @@ const paintings: Painting[] = [
   // — Full pages —
   { id: 1,  title: "Lascaux IV",        year: "2026", medium: "Oil on canvas", dimensions: '60" x 30"', image: "/images/lascaux.jpg",        type: "page",     slug: "lascaux",         width: 1000, height: 800  },
   { id: 2,  title: "Subject; Predicate.",               year: "2026", medium: "Oil on canvas", dimensions: '24" × 30"', image: "/images/subject.jpg",           type: "page",     slug: "subject",           width: 800, height: 1000 },
-  { id: 3,  title: "Church Goer",        year: "2026", medium: "Oil on canvas", dimensions: '36" × 30"', image: "/images/churchgoer.jpg",        type: "page",     slug: "church",         width: 960, height: 800  },
+  { id: 3,  title: "Church",        year: "2026", medium: "Oil on canvas", dimensions: '36" × 30"', image: "/images/churchgoer.jpg",        type: "page",     slug: "church",         width: 960, height: 800  },
   { id: 4,  title: "Television Landscape",        year: "2025", medium: "Oil on canvas", dimensions: '30" × 40"', image: "/images/tvinland.jpeg",        type: "page",     slug: "tvinland",         width: 800, height: 960  },
   { id: 5,  title: "Running out of Time into First",               year: "2026", medium: "Oil on canvas", dimensions: '30" × 40"', image: "/images/celltv.jpg",           type: "page",     slug: "celltv",           width: 800, height: 1000 },
   { id: 6,  title: "Cube Squared",      year: "2026", medium: "Oil on canvas",     dimensions: '38" × 60"', image: "/images/planesandtrees.jpeg",   type: "page",     slug: "planesandtrees",   width: 1000, height: 800, sold: true },
